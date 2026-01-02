@@ -1,0 +1,5 @@
+{
+  "name": "Milk Generator Simulator",
+  "description": "An interactive manual expression simulator featuring twin collectors, overflow physics, and haptic feedback.",
+  "requestFramePermissions": []
+}
